@@ -1,0 +1,11 @@
+{
+  "rules": {
+    "komentar": {
+      ".read": true,
+      "$id": {
+        ".write": "!data.exists()",
+        ".validate": "newData.hasChildren(['nama','pesan','waktu']) && newData.child('nama').isString() && newData.child('nama').val().length <= 30 && newData.child('pesan').isString() && newData.child('pesan').val().length <= 300"
+      }
+    }
+  }
+}
